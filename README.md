@@ -42,7 +42,7 @@ Mi diferenciador es combinar **análisis de datos, procesos ETL y bases de datos
 #### 📊 Análisis de Datos, ETL y Bases de Datos
 | Proyecto | Stack | Qué demuestra |
 |---|---|---|
-| [**Northwind Power BI Analytics**](https://github.com/MarcosMartinezB/Eva3_Manejo_de_Datos) | `Power BI` `DAX` `BI` | Dashboards interactivos con medidas DAX personalizadas, KPIs vs metas (415K) y *drill-through* temporal. |
+| [**Northwind Power BI Analytics**](https://github.com/MarcosMartinezB/northwind-powerbi-analytics) | `Power BI` `DAX` `BI` | Dashboards interactivos con medidas DAX personalizadas, KPIs vs metas (415K) y *drill-through* temporal. |
 | [**Amazon (~300 MB) + Northwind ETL**](https://github.com/MarcosMartinezB/amazon-northwind-knime-etl) | `KNIME` `MySQL` `SQL` | Limpieza y análisis de 892K+ registros en KNIME + consultas SQL relacionales con reportes CSV automatizados. |
 | [**Oracle PL/SQL — Ventas, Stock y Roles**](https://github.com/MarcosMartinezB/oracle-plsql-sales-inventory) | `Oracle SQL` `PL/SQL` | Procedimientos almacenados, bloqueo `FOR UPDATE`, validaciones de negocio, JOINs y control de permisos DCL. |
 
