@@ -1,0 +1,13 @@
+<svg width="1000" height="64" viewBox="0 0 1000 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891B2" />
+      <stop offset="50%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="64" rx="12" fill="url(#footerGrad)" />
+  <text x="500" y="37" text-anchor="middle" fill="#E0F2FE" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="0.8">
+    Open to IT Internships (Práctica Profesional) &amp; Junior Roles in Data Analytics / Backend
+  </text>
+</svg>

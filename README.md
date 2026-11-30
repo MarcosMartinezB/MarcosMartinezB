@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=210&section=header&text=Marcos%20Mart%C3%ADnez%20Bravo&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Analista%20Programador%20%7C%20Data%20Analytics%20%26%20Backend%20Developer&descAlignY=60&descSize=17&animation=fadeIn" alt="Header Banner" width="100%" />
+  <img src="./assets/header.svg" alt="Marcos Martínez Bravo — Data Analytics & Backend Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -96,5 +96,5 @@ My core strength lies in bridging **data analytics, ETL pipelines, and SQL/NoSQL
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=110&section=footer" alt="Footer Banner" width="100%" />
+  <img src="./assets/footer.svg" alt="Open to IT Internships & Junior Roles" width="100%" />
 </p>

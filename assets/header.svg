@@ -1,0 +1,51 @@
+<svg width="1000" height="220" viewBox="0 0 1000 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="52%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0891B2" />
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="15%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowRight" cx="85%" cy="80%" r="45%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="220" rx="16" fill="url(#bgGrad)" />
+  <rect width="1000" height="220" rx="16" fill="url(#grid)" />
+  <rect width="1000" height="220" rx="16" fill="url(#glowLeft)" />
+  <rect width="1000" height="220" rx="16" fill="url(#glowRight)" />
+
+  <!-- Top accent bar -->
+  <rect x="340" y="34" width="320" height="4" rx="2" fill="url(#accentLine)" />
+
+  <!-- Name -->
+  <text x="500" y="96" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="0.5">
+    Marcos Martínez Bravo
+  </text>
+
+  <!-- Subtitle -->
+  <text x="500" y="136" text-anchor="middle" fill="#E0F2FE" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="0.4">
+    Analista Programador  •  Data Analytics &amp; Backend Developer
+  </text>
+
+  <!-- Tech pills -->
+  <text x="500" y="172" text-anchor="middle" fill="#7DD3FC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="1.2">
+    POWER BI  ·  KNIME  ·  SQL / PL-SQL  ·  PYTHON  ·  DJANGO  ·  MONGODB
+  </text>
+
+  <!-- Subtle bottom wave -->
+  <path d="M0 198 Q 250 182 500 198 T 1000 198 L 1000 220 L 0 220 Z" fill="#0D1117" fill-opacity="0.35" />
+</svg>
